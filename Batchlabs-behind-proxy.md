@@ -2,6 +2,9 @@
 
 ## Windows
 BatchLabs should be able to detect system proxy settings on windows and prompt you for credentials if needed.
+
+![](images/proxy-auth-window.png)
+
 If for some reason this doesn't work for you you can also set the `HTTP_PROXY` and `HTTPS_PROXY` environment variables(See OSX and Linux section)
 
 ## OSX and Linux
