@@ -1,4 +1,4 @@
-# BatchLabs behind corporate proxy
+# BatchLabs behind corporate proxy(Version 0.13.0 and above)
 
 ## Windows
 BatchLabs should be able to detect system proxy settings on windows and prompt you for credentials if needed.
