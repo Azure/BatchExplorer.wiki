@@ -6,6 +6,7 @@ Batch Explorer collects usage data and sends it to Microsoft to help improve our
 Here is a list of all events, metrics and data being uploaded:
 * When the application starts
 * When user turns off telemetry
+* When navigating between sections of the application.
 * Various errors that are not caught in the application(Only the name and the sanitized stacktrace are uploaded)
 
 
