@@ -9,7 +9,12 @@ Here is a list of all events, metrics and data being uploaded:
 * When navigating between sections of the application.
 * Various errors that are not caught in the application(Only the name and the sanitized stacktrace are uploaded)
 
-
+Properties attached:
+* Computer OS
+* Computer Arch
+* Location
+* Randomly generated session id
+* Randomly generated machine id
 # How to disable crash reporting and telemetry
 While Batch explorer is open on the title bar menu go to  `edit` > `Telemetry settings` > `Disable (restart required)`
 
