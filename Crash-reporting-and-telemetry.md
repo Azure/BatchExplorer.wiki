@@ -8,6 +8,7 @@ Here is a list of all events, metrics and data being uploaded:
 * When user turns off telemetry
 * When navigating between sections of the application.
 * Various errors that are not caught in the application(Only the name and the sanitized stacktrace are uploaded)
+* When executing an action(Like cloning a tasks). The action name and the number of entities affected are tracked
 
 Properties attached:
 * Computer OS
