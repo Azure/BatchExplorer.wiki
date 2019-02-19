@@ -1,4 +1,4 @@
-# BatchLabs behind corporate proxy
+# BatchExplorer behind a corporate proxy
 
 Added in Version 0.13.0
 
