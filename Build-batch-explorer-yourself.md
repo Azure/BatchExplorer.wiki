@@ -7,6 +7,11 @@
 5. Alternatively to 3. and 4. you can use `npm install -g windows-build-tools`
 
 Why python 2? Unfortunately building native dependencies for NodeJS uses node-gyp which was written for python 2. [see issue](https://github.com/nodejs/node-gyp/issues/1337). 
+
+You can view the steps the Azure DevOps CI has to setup the build:
+* [Windows](https://github.com/Azure/BatchExplorer/blob/master/.vsts/win/win-dependencies.yml)
+* [OSX](https://github.com/Azure/BatchExplorer/blob/master/.vsts/darwin/darwin-dependencies.yml)
+* [Linux](https://github.com/Azure/BatchExplorer/blob/master/.vsts/linux/linux-dependencies.yml)
 #### 2. Clone the repo
 - At stable branch `git clone -b stable https://github.com/Azure/BatchExplorer`
 - Or for the latest changes `git clone https://github.com/Azure/BatchExplorer`
