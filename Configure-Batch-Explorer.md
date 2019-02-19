@@ -4,3 +4,11 @@ Batch Explorer provides a multitude of settings to tailor your experience to you
 You can either press `ctrl+,` on windows/linux or `CMD+,` on OSX. You can also click on the profile button in the left navigation and pick settings in the menu.
 
 ![](images/open-settings.png)
+
+
+## Other configuration
+There is some other configuration that might not be in the settings or can be changed in other places.
+
+* **Timezone**: You can change which timezone dates are displayed in. In the footer there is a section that will let you switch quickly betwen your local timezone and UTC
+
+![](images/change-timezone.png)
