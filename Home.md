@@ -1,4 +1,4 @@
-Welcome to the Batch Explorer wiki! You can find here documentation on how to use certain features of Batch Explorer.
+Welcome to the Batch Explorer wiki! Here you can find documentation on how to use certain features of Batch Explorer.
 
 * [Configure Batch Explorer](Configure-Batch-Explorer)
 * [Connect to national clouds](Use-national-clouds)
