@@ -3,7 +3,7 @@
 1. **Install node.js version `10` or greater. [Download](https://nodejs.org/en/download/)**
 2. Install python **3.6** (doesn't need to be in the path if that breaks your environment)
 3. Install python **2.7** (Recommended not to set in your path). Then run `npm config set python <path/to/your/python2/install>`
-4. Have a visual studio 2015+ installed(For windows only and recommended to have 2017+)
+4. Have a Visual Studio 2015+ installed(For Windows only and recommended to have VS 2017+)
 5. Alternatively to 3. and 4. you can use `npm install -g windows-build-tools`
 
 Why python 2? Unfortunately building native dependencies for NodeJS uses node-gyp which was written for python 2. [see issue](https://github.com/nodejs/node-gyp/issues/1337). 
@@ -18,7 +18,7 @@ You can view the steps the Azure DevOps CI has to setup the build:
 
 Move to the directory `cd BatchExplorer`
 
-#### 3. Build the app with all in one command line(Windows only)
+#### 3. Build the app with the all in one command line (Windows only)
 Call this command and it will check you have everything setup correctly and build the app.
 ```
 .\scripts\install\install-windows
@@ -31,10 +31,10 @@ npm install
 pip3 install -r python/requirements.txt # or pip if on windows or only have python 3.6 installed
 ```
 
-#### 4.5 Setup some configuration(Only in certain case)
-If you didn't installed python in the path you will need to let BatchExplorer know where it is.
-Set an environment variable called `BL_PYTHON_PATH` with that path to the python executable.
-BatchExplorer will look first to see if this environment variable is set if not try `python3` and then `python` to find an installation of python 3.6
+#### 4.5 Setup some configuration (Only in certain cases)
+If you didn't install python in the path, you will need to let Batch Explorer know where it is.
+Set an environment variable called `BL_PYTHON_PATH` with the path to the python executable.
+Batch Explorer will first look to see if this environment variable is set. If it's not, it will try `python3` and then `python` to find an installation of python 3.6
 
 #### 5. Build and run the application
 ```bash
