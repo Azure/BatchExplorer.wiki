@@ -1,0 +1,1 @@
+Batch Explorer supports connecting to national clouds. To do so you can pick change in the top menu `Environment > Azure environment` to the desired one.
