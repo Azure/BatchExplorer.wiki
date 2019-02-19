@@ -7,7 +7,7 @@ You will have to change Batch Explorer environment. To do so, on the top menu ba
 
 Batch Explorer should close and show the login window to the specified cloud environment.
 
-To revert to public cloud go back to the menu item `Environment > Azure environment` and pick `Azure public`
+To revert to public cloud go back to the menu item `Environment > Azure environment` and pick `Azure Public`
 
 
 Please note that national clouds can be a bit behind in Batch API versions and Batch Explorer `insider` version might upgrade for public cloud to get the newest functionalities which would break the national cloud experience. In the time national cloud is out of date user can stay on the `stable` version of Batch Explorer which will always be compatible.
