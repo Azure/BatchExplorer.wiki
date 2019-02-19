@@ -7,7 +7,7 @@ You can either press `ctrl+,` on windows/linux or `CMD+,` on OSX. You can also c
 
 
 ## Other configuration
-There is some other configuration that might not be in the settings or can be changed in other places.
+There are some other configuration options that might not be in the settings or can be changed in other places.
 
 * **Timezone**: You can change which timezone dates are displayed in. In the footer there is a section that will let you switch quickly betwen your local timezone and UTC
 
