@@ -1,7 +1,7 @@
 Batch Explorer supports connecting to national clouds. 
 
 ## Login to a national cloud
-You will have to change Batch Explorer environment. To do so, on the top menu bar `Environment > Azure environment` to the desired one.
+You will have to change Batch Explorer environment. To do so, on the top menu bar, change `Environment > Azure environment` to the desired one.
 
 ![](images/national-clouds.png)
 
