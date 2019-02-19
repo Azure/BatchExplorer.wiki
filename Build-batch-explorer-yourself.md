@@ -3,7 +3,7 @@
 1. **Install node.js version `10` or greater. [Download](https://nodejs.org/en/download/)**
 2. Install python **3.6** (doesn't need to be in the path if that breaks your environment)
 3. Install python **2.7** (Recommended not to set in your path). Then run `npm config set python <path/to/your/python2/install>`
-4. Have a visual studio 2015+ installed(For windows)
+4. Have a visual studio 2015+ installed(For windows only and recommended to have 2017+)
 5. Alternatively to 3. and 4. you can use `npm install -g windows-build-tools`
 
 Why python 2? Unfortunately building native dependencies for NodeJS uses node-gyp which was written for python 2. [see issue](https://github.com/nodejs/node-gyp/issues/1337). 
