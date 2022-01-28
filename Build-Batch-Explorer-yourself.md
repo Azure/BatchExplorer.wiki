@@ -1,14 +1,15 @@
 
 #### 1. Prerequisites
-1. Install node.js version **12** or greater. [Download](https://nodejs.org/en/download/)**
-2. Install python **3.6** or higher (doesn't need to be in the path if that breaks your environment)
-3. Have a Visual Studio 2015+ installed (For Windows only and recommended to have VS 2017+)
+1. Install node.js version **16** or greater. [Download](https://nodejs.org/en/download/)**
+2. Install python **3.6** or higher
+3. Have a Visual Studio 2017+ installed
 4. Alternatively to 2. and 3. you can use `npm install -g windows-build-tools`
 
 You can view the steps the Azure DevOps CI has to setup the build:
 * [Windows](https://github.com/Azure/BatchExplorer/blob/master/.vsts/win/win-dependencies.yml)
 * [OSX](https://github.com/Azure/BatchExplorer/blob/master/.vsts/darwin/darwin-dependencies.yml)
 * [Linux](https://github.com/Azure/BatchExplorer/blob/master/.vsts/linux/linux-dependencies.yml)
+
 #### 2. Clone the repo
 - At stable branch `git clone -b stable https://github.com/Azure/BatchExplorer`
 - Or for the latest changes `git clone https://github.com/Azure/BatchExplorer`
@@ -25,11 +26,11 @@ Call this command and it will check you have everything setup correctly and buil
 #### 4. Install the dependencies
 ```bash
 npm install
-pip3 install -r python/requirements.txt # or pip if on windows or only have python 3 installed
+pip3 install -r python/requirements.txt
 ```
 
 #### 4.5 Setup some configuration (Only in certain cases)
-If you didn't install python in the path, you will need to let Batch Explorer know where it is.
+If Python isn't on your path, you will need to let Batch Explorer know where it is.
 Set an environment variable called `BL_PYTHON_PATH` with the path to the python executable.
 Batch Explorer will first look to see if this environment variable is set. If it's not, it will try `python3` and then `python` to find an installation of python 3
 
